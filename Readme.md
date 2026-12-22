@@ -76,9 +76,9 @@
 <img width="100%" src="https://raw.githubusercontent.com/jieponk/jieponk/output/trophies.svg" alt="GitHub trophies" />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jieponk/jieponk/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jieponk/jieponk/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/jieponk/jieponk/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jieponk/jieponk/output/contribution-emak-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jieponk/jieponk/output/contribution-emak.svg" />
+  <img alt="GitHub contribution graph: emak on a scooter signals left, turns right and sends every square flying" src="https://raw.githubusercontent.com/jieponk/jieponk/output/contribution-emak.svg" />
 </picture>
 
 </div>
